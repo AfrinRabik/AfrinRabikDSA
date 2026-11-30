@@ -5,10 +5,7 @@ class Solution
         int count=0;
         for(int i=0;i<hours.length;i++)
         {
-            if(hours[i]>=target)
-            {
-                count++;
-            }
+            if(hours[i]>=target)count++;
         }
         return count;
     }
