@@ -6,7 +6,7 @@ class Solution
         for(int i=0;i<operations.length;i++)
         {
             String word=operations[i];
-           char ch[]=word.toCharArray();
+           
             if(word.contains("+"))
             {
                 x++;
