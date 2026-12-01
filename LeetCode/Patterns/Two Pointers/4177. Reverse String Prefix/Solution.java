@@ -14,11 +14,7 @@ class Solution
             right--;
         }
     
-    String res="";
-    for(int i=0;i<ch.length;i++)
-    {
-        res+=ch[i];
-    }
-    return res;
+    
+    return new String(ch);
     }
 }
