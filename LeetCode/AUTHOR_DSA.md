@@ -3,7 +3,7 @@
 Track your progress on the Curated 100hrs DSA core interview preparation list.
 
 ## Progress
-- **Completed:** 1 / 238 (0.4%)
+- **Completed:** 3 / 238 (1.3%)
 
 ---
 
@@ -174,7 +174,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 - [ ] Shuffle String
 - [ ] Merge Strings Alternately
 - [ ] Fizz Buzz
-- [ ] Number of Strings That Appear as Substrings in Word
+- [x] [Number of Strings That Appear as Substrings in Word](./Java/Easy/1967. Number of Strings That Appear as Substrings in Word/)
 - [ ] Count Asterisks
 - [ ] Strong Password Checker
 - [ ] Circular Sentence
@@ -227,7 +227,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 - [ ] Vowel-less Game
 - [ ] Chessboard Square Color
 - [ ] Number
-- [ ] Number of Strings That Appear as Substrings in Word
+- [x] [Number of Strings That Appear as Substrings in Word](./Java/Easy/1967. Number of Strings That Appear as Substrings in Word/)
 
 ### 📂 PHASE  4  –  HASHING  /  ADVANCED  STRIN
 - [ ] Valid Anagram
