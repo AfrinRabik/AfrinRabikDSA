@@ -8,8 +8,8 @@
 Array, String, Trie, Rolling Hash, String Matching, Hash Function
 
 ### 🚀 Performance
-- **Runtime:** N/A
-- **Memory:** N/A
+- **Runtime:** 2 ms
+- **Memory:** 43.3 MB
 
 ---
 
